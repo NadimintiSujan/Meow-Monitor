@@ -1,4 +1,4 @@
-# 🐱 Cat Fact Tracker
+# Meow Monitor
 
 A modern, full-stack web application for discovering, collecting, and managing fascinating cat facts. Built with Next.js, TypeScript, Tailwind CSS, and FastAPI.
 
